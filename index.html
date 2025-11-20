@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise de Hemograma - Resultados Laboratoriais</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>📊 Análise de Hemograma Completo</h1>
+            <p class="subtitle">Resultados e Interpretação dos Exames Laboratoriais</p>
+        </header>
+
+        <div class="summary-cards">
+            <div class="summary-card normal">
+                <div class="summary-icon">✅</div>
+                <div class="summary-content">
+                    <h3>Normal</h3>
+                    <p class="summary-number">15</p>
+                    <p class="summary-label">Parâmetros</p>
+                </div>
+            </div>
+            <div class="summary-card alert">
+                <div class="summary-icon">⚠️</div>
+                <div class="summary-content">
+                    <h3>Alerta</h3>
+                    <p class="summary-number">1</p>
+                    <p class="summary-label">Parâmetro</p>
+                </div>
+            </div>
+            <div class="summary-card limit">
+                <div class="summary-icon">📊</div>
+                <div class="summary-content">
+                    <h3>No Limite</h3>
+                    <p class="summary-number">2</p>
+                    <p class="summary-label">Parâmetros</p>
+                </div>
+            </div>
+        </div>
+
+        <section class="section" id="serie-vermelha">
+            <div class="section-header" onclick="toggleSection('serie-vermelha')">
+                <h2>🔴 Série Vermelha (Eritrócitos)</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <div class="exam-grid">
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>Hemácias</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">4,83 milhões/mm³</div>
+                        <div class="exam-reference">Referência: 4,5 a 5,9 milhões/mm³</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 70%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Contagem de glóbulos vermelhos. Avalia a capacidade de transporte de oxigênio do sangue.
+                        </div>
+                    </div>
+
+                    <div class="exam-card limit">
+                        <div class="exam-header">
+                            <h3>Hemoglobina</h3>
+                            <span class="status-badge limit">NO LIMITE</span>
+                        </div>
+                        <div class="exam-value">13,50 g/dL</div>
+                        <div class="exam-reference">Referência: 13,5 a 17,5 g/dL</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill limit" style="width: 0%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Proteína que transporta oxigênio nos glóbulos vermelhos. Indicador importante de anemia.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>Hematócrito</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">44,80%</div>
+                        <div class="exam-reference">Referência: 41,0 a 53,0%</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 32%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Percentual de glóbulos vermelhos no volume total de sangue. Avalia concentração de células vermelhas.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>VCM</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">92,8 fL</div>
+                        <div class="exam-reference">Referência: 80,0 a 100,0 fL</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 64%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Volume Globular Médio - Tamanho médio dos glóbulos vermelhos. Ajuda a classificar tipos de anemia.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>HCM</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">28,0 pg</div>
+                        <div class="exam-reference">Referência: 26,0 a 34,0 pg</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 25%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Hemoglobina Corpuscular Média - Quantidade média de hemoglobina por glóbulo vermelho.
+                        </div>
+                    </div>
+
+                    <div class="exam-card alert">
+                        <div class="exam-header">
+                            <h3>CHCM</h3>
+                            <span class="status-badge alert">ABAIXO DO NORMAL</span>
+                        </div>
+                        <div class="exam-value">30,1%</div>
+                        <div class="exam-reference">Referência: 31,0 a 37,0 g/dL</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill alert" style="width: 0%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Concentração de Hemoglobina Corpuscular Média - Indica a "cor" das hemácias (hipocromia/normocromia).
+                        </div>
+                        <div class="alert-message">
+                            ⚠️ <strong>Levemente abaixo do valor mínimo</strong> (0,9% abaixo). Pode indicar leve hipocromia ou início de deficiência de ferro.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>RDW</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">12,7%</div>
+                        <div class="exam-reference">Referência: 11,2 a 15,6%</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 34%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Amplitude de Distribuição dos Eritrócitos - Mede a variação do tamanho dos glóbulos vermelhos.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="serie-branca">
+            <div class="section-header" onclick="toggleSection('serie-branca')">
+                <h2>⚪ Série Branca (Leucócitos)</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <div class="exam-grid">
+                    <div class="exam-card limit">
+                        <div class="exam-header">
+                            <h3>Leucócitos Totais</h3>
+                            <span class="status-badge limit">NO LIMITE</span>
+                        </div>
+                        <div class="exam-value">5.310/mm³</div>
+                        <div class="exam-reference">Referência: 5.000 a 10.000/mm³</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill limit" style="width: 6%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Contagem total de glóbulos brancos. Avalia defesa imunológica e possíveis infecções ou processos inflamatórios.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>Eosinófilos</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">3,20% / 170/mm³</div>
+                        <div class="exam-reference">Referência: 0 a 6% / 0 a 600/mm³</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 53%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Relacionados a processos alérgicos, parasitoses e algumas doenças autoimunes.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>Basófilos</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">0,30% / 16/mm³</div>
+                        <div class="exam-reference">Referência: 0 a 2% / 0 a 200/mm³</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 15%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Envolvidos em reações alérgicas e processos inflamatórios.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>Linfócitos Típicos</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">36,60% / 1.943/mm³</div>
+                        <div class="exam-reference">Referência: 20 a 40% / 1.000 a 4.000/mm³</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 83%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Células de defesa específica do sistema imunológico (produção de anticorpos, resposta imune celular).
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>Linfócitos Atípicos</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">0,00% / 0/mm³</div>
+                        <div class="exam-reference">Referência: 0%</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Linfócitos com alterações morfológicas, geralmente presentes em infecções virais.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>Monócitos</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">9,40% / 499/mm³</div>
+                        <div class="exam-reference">Referência: 1 a 10% / 50 a 1.000/mm³</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 93%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Fagocitose de microorganismos e células mortas, apresentação de antígenos.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>Neutrófilos Segmentados</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">50,50% / 2.682/mm³</div>
+                        <div class="exam-reference">Referência: 36 a 70% / 1.800 a 7.000/mm³</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 43%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Primeira linha de defesa contra infecções bacterianas, fagocitose.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="serie-plaquetaria">
+            <div class="section-header" onclick="toggleSection('serie-plaquetaria')">
+                <h2>🟡 Série Plaquetária</h2>
+                <span class="toggle-icon">▼</span>
+            </div>
+            <div class="section-content">
+                <div class="exam-grid">
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>Plaquetas</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">261.000/mm³</div>
+                        <div class="exam-reference">Referência: 140.000 a 400.000/mm³</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 46%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Coagulação sanguínea e hemostasia. Previnem sangramentos.
+                        </div>
+                    </div>
+
+                    <div class="exam-card normal">
+                        <div class="exam-header">
+                            <h3>VPM</h3>
+                            <span class="status-badge normal">NORMAL</span>
+                        </div>
+                        <div class="exam-value">8,60 fL</div>
+                        <div class="exam-reference">Referência: 6,0 a 11,0 fL</div>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 52%"></div>
+                        </div>
+                        <div class="exam-description">
+                            <strong>Função:</strong> Volume Plaquetário Médio - Tamanho médio das plaquetas. Útil para avaliar produção e destruição de plaquetas.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="conclusion-section">
+            <h2>📋 Resumo da Análise</h2>
+            
+            <div class="conclusion-card alert">
+                <h3>⚠️ Valores Fora do Normal</h3>
+                <div class="conclusion-item">
+                    <strong>CHCM (30,1%)</strong> - Levemente abaixo do normal
+                    <ul>
+                        <li>Valor mínimo de referência: 31,0%</li>
+                        <li>Diferença: 0,9% abaixo do mínimo</li>
+                        <li><strong>Interpretação:</strong> Leve hipocromia possível. Pode ser normal em alguns casos ou indicar início de deficiência de ferro.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="conclusion-card limit">
+                <h3>📊 Valores no Limite</h3>
+                <div class="conclusion-item">
+                    <ul>
+                        <li><strong>Hemoglobina (13,50 g/dL)</strong> - No limite mínimo (13,5 g/dL)</li>
+                        <li><strong>Leucócitos (5.310/mm³)</strong> - No limite mínimo (5.000/mm³)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="conclusion-card normal">
+                <h3>✅ Conclusão Geral</h3>
+                <p>O hemograma apresenta <strong>apenas uma alteração leve</strong>: a CHCM está 0,9% abaixo do valor mínimo de referência. Todos os demais parâmetros estão dentro da normalidade, embora alguns valores (hemoglobina e leucócitos) estejam próximos aos limites inferiores.</p>
+                
+                <div class="recommendations">
+                    <h4>Recomendações:</h4>
+                    <ul>
+                        <li>A alteração da CHCM é muito leve e pode não ter significado clínico significativo</li>
+                        <li>Avaliar em conjunto com sintomas clínicos e histórico do paciente</li>
+                        <li>Considerar dosagem de ferritina e ferro sérico para investigar possível deficiência de ferro</li>
+                        <li>Acompanhamento com médico para interpretação clínica adequada</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="disclaimer">
+                <p><em>Nota: Esta análise é baseada apenas nos valores laboratoriais. A interpretação final deve ser feita por um médico que correlacionará os resultados com o quadro clínico do paciente.</em></p>
+            </div>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
